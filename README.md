@@ -7,6 +7,10 @@ An interactive, modern, and high-performance web teleprompter designed for speak
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Technologies](https://img.shields.io/badge/technologies-HTML%20%7C%20CSS%20%7C%20JS-brightgreen.svg)
 
+> 🚀 **New: [Teleprompter: Voice Scroll](https://teleprompter-voice-scroll.com/)** — the next generation of this teleprompter is here.  
+> Try it at **[teleprompter-voice-scroll.com](https://teleprompter-voice-scroll.com/)**.  
+> This repository is the original web version and is no longer maintained.
+
 ---
 
 ## ✨ Key Features

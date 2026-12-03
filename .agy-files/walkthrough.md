@@ -49,3 +49,8 @@ This document contains a summary of all changes applied to the project since its
 ### PR #9, #10 & #11: End of Document and Auto-Resume
 - **Change:** End of document markers (`>> End of Document <<` and `- | - | -`) were added and are rendered dynamically. Mouse scrolling now stops the reading but automatically resumes after 0.5 seconds of releasing the wheel. The numeric speed indicator was moved up to avoid visual collisions with the center guide.
 - **Reason:** Improve feedback for the end of reading and enhance the usability of manual backward scrolling.
+
+### PR #15: Announcement of Teleprompter: Voice Scroll
+- **Change:** A notice was added to the README intro, right after the badges, announcing the new project **Teleprompter: Voice Scroll** and linking to its public website (teleprompter-voice-scroll.com).
+- **Change:** The notice also states that this repository is the original web version and is no longer maintained (the repository will be archived after merge).
+- **Reason:** Direct visitors of this repository to the next-generation teleprompter.
