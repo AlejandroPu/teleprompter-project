@@ -52,4 +52,5 @@ This document contains a summary of all changes applied to the project since its
 
 ### PR #15: Announcement of Teleprompter: Voice Scroll
 - **Change:** A notice was added to the README intro, right after the badges, announcing the new project **Teleprompter: Voice Scroll** and linking to its public website (teleprompter-voice-scroll.com).
+- **Change:** The notice also states that this repository is the original web version and is no longer maintained (the repository will be archived after merge).
 - **Reason:** Direct visitors of this repository to the next-generation teleprompter.
